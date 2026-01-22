@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yucca Stomatology - Современная Стоматология</title>
+    <meta name="description"
+        content="Премиальная стоматология для заботы о вашей улыбке. Инновационные технологии и комфорт.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-animation">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="page-wrapper">
+        <header class="header">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M20 0C8.9543 0 0 8.9543 0 20C0 31.0457 8.9543 40 20 40C31.0457 40 40 31.0457 40 20C40 8.9543 31.0457 0 20 0ZM20 36C11.1634 36 4 28.8366 4 20C4 11.1634 11.1634 4 20 4C28.8366 4 36 11.1634 36 20C36 28.8366 28.8366 36 20 36Z"
+                        fill="#1A1A1A" />
+                    <path
+                        d="M20 10C17.2386 10 15 12.2386 15 15V25C15 27.7614 17.2386 30 20 30C22.7614 30 25 27.7614 25 25V15C25 12.2386 22.7614 10 20 10ZM23 25C23 26.6569 21.6569 28 20 28C18.3431 28 17 26.6569 17 25V15C17 13.3431 18.3431 12 20 12C21.6569 12 23 13.3431 23 15V25Z"
+                        fill="#1A1A1A" />
+                </svg>
+                <span class="logo-text">Yucca<br>Dental</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-link">Услуги</a>
+                <a href="#" class="nav-link">О клинике</a>
+                <a href="#" class="nav-link">Врачи</a>
+                <a href="#" class="nav-link">Отзывы</a>
+                <a href="#" class="nav-link">Контакты</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="appointment-link">Записаться на прием</a>
+                <div class="icon-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="icon">
+                        <path
+                            d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <main class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Здоровье ваших зубов.<br>
+                    <span class="italic-accent">Инновации</span> для<br>
+                    идеальной улыбки.
+                </h1>
+
+                <!-- Glass Cards -->
+                <div class="cards-container">
+                    <div class="glass-card">
+                        <div class="card-content">
+                            <h3>Терапия</h3>
+                            <p>Безболезненное лечение и профилактика</p>
+                        </div>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-content">
+                            <h3>Эстетика</h3>
+                            <p>Виниры и отбеливание нового поколения</p>
+                        </div>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-content">
+                            <h3>Имплантация</h3>
+                            <p>Восстановление с пожизненной гарантией</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <!-- Main Video - Optimized with poster for instant display -->
+                        <video class="main-video" autoplay muted loop playsinline preload="auto" poster="poster.jpg"
+                            style="pointer-events: none;">
+                            <source src="0122_optimized.webm" type="video/webm">
+                            <source src="0122_optimized.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay" style="pointer-events: auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
